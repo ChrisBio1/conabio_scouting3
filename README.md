@@ -1,2 +1,2 @@
-# conabio_scouting3
-Repositorio de inspección de proyectos
+# Inspección de repositorios
+La función del presente repositorio es explorar la estructura de diversos repositorios de la CONABIO.
